@@ -1,5 +1,25 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>[REEMPLAZAR: URL DEL SITIO]/</loc></url>
-<!-- Añade las páginas legales con tu dominio real -->
+
+  <url>
+    <loc>https://kexory.github.io/Kivoplix/</loc>
+  </url>
+
+  <url>
+    <loc>https://kexory.github.io/Kivoplix/pages/terminos.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kexory.github.io/Kivoplix/pages/privacidad.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kexory.github.io/Kivoplix/pages/cookies.html</loc>
+  </url>
+
+  <url>
+    <loc>https://kexory.github.io/Kivoplix/pages/reembolsos.html</loc>
+  </url>
+
 </urlset>
