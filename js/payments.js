@@ -6,7 +6,7 @@
   function open(planId) {
     const t = T(); dlg && dlg.remove(); dlg = document.createElement('dialog'); document.body.append(dlg);
     dlg.innerHTML = `<button class="icon-btn x" type="button" aria-label="${t.close}" data-x>✕</button><h3>${t.enroll}</h3>
-      <div class="fld"><label for="kp">${t.plan}</label><select id="kp">${K.plans.map(p => <option value="${p.id}" ${p.id === planId ? 'selected' : ''}>${p.name} · $${p.price} ${p.currency}</option>).join('')}</select></div>
+      <div class="fld"><label for="kp">${t.plan}</label><select id="kp">${K.plans.map(p => `<option value="${p.id}" ${p.id === planId ? 'selected' : ''}>${p.name} · $${p.price} ${p.currency}</option>`).join('')}</select></div>
       <div class="fld"><label for="kn">${t.name}</label><input id="kn" autocomplete="name" maxlength="80"><span class="err" id="en"></span></div>
       <div class="fld"><label for="ke">${t.email}</label><input id="ke" type="email" autocomplete="email" maxlength="120" required><span class="err" id="ee"></span></div>
       <div class="fld"><label for="kt">${t.phone}</label><input id="kt" type="tel" autocomplete="tel" inputmode="tel" placeholder="+52 833 000 0000" maxlength="20" required><small class="mut">${t.phoneNote}</small><span class="err" id="et"></span></div>
