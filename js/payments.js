@@ -194,8 +194,8 @@
         await loadHotmart();
 
         const elements = window.checkoutElements.init(
-          'overlayCheckout',
-          { offer }
+        'overlayCheckout',
+        { off: offer }
         );
 
         trigger.hidden = false;
