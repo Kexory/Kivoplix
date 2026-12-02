@@ -2217,8 +2217,8 @@ expectedOutcome: {
     "es": "Aviso de privacidad",
     "en": "Privacy Notice",
     "intro": {
-      "es": "Última actualización: 1 de Diciembre de 2026. Este aviso describe el tratamiento de datos personales relacionado con el sitio y los servicios de Kivoplix. Debe ponerse a disposición antes de recopilar datos personales.",
-      "en": "Last updated: December 1, 2026. This notice describes the processing of personal data related to the Kivoplix website and services. It must be made available before personal data is collected."
+      "es": "Última actualización: 1 de diciembre de 2026. Este aviso describe el tratamiento de datos personales relacionado con el sitio y los servicios de Kivoplix. Debe ponerse a disposición antes de recopilar datos personales.",
+"en": "Last updated: December 1, 2026. This notice describes the processing of personal data related to the Kivoplix website and services. It must be made available before personal data is collected."
     },
     "sections": [
       {
@@ -2248,7 +2248,7 @@ expectedOutcome: {
           ],
           "en": [
             "Depending on the interaction and the features actually enabled, the following may be processed: name; email address; plan and enrollment status; payment amount, currency, date and reference; support communications; Plus guide selections; referral code or reference; and information needed to verify access or prevent fraud.",
-            "When visiting the website, the browser stores preferences such as language, reduced motion and custom cursor settings locally through localStorage. In addition, Google Analytics 4 collects information about website usage, such as pages visited, interactions, visit duration, browser, device, language and related technical data. The hosting server and external services may also receive ordinary technical data such as IP address, date and time, browser type, device and resource requests. This information is used to analyze website performance and improve the user experience. Advertising pixels and personalized advertising tools are not used."
+            "When visiting the website, the browser stores preferences such as language, reduced motion and custom cursor settings locally through localStorage. In addition, Google Analytics 4 collects information about website usage, such as pages visited, interactions, visit duration, browser, device, language and related technical data. The hosting server and external services may also receive ordinary technical data such as IP address, date and time, browser type, device and resource requests. This information is used to analyze website performance and improve the user experience. Advertising pixels and personalized advertising tools are not used.",
             "Sensitive personal information is not deliberately requested. The enrollment form requests a telephone number to verify access requests and administer the community. When joining a WhatsApp group, that number and certain profile information may be visible to other members depending on that service’s settings and WhatsApp privacy options."
           ]
         }
@@ -2303,12 +2303,12 @@ expectedOutcome: {
           "en": "Website analytics and statistics"
         },
         "body": {
-          "es": [
-  "El sitio utiliza Google Analytics 4, un servicio de análisis web proporcionado por Google. Esta herramienta permite conocer cómo las personas utilizan Kivoplix, qué páginas visitan, qué interacciones realizan y obtener estadísticas generales sobre el funcionamiento del sitio. La información recopilada puede incluir datos del navegador, dispositivo, idioma, ubicación aproximada y actividad dentro del sitio. Google procesa esta información conforme a sus propias condiciones y políticas de privacidad. Kivoplix no utiliza estos datos para vender información personal ni para crear campañas de publicidad personalizada."
-],
-"en": [
-  "The website uses Google Analytics 4, a web analytics service provided by Google. This tool helps understand how people use Kivoplix, which pages they visit, what interactions they perform and provides general statistics about website performance. The information collected may include browser, device, language, approximate location and activity within the website. Google processes this information under its own terms and privacy policies. Kivoplix does not use this data to sell personal information or create personalized advertising campaigns."
-]
+         "es": [
+        "El sitio utiliza Google Analytics 4, un servicio de análisis web proporcionado por Google. Esta herramienta permite conocer cómo las personas utilizan Kivoplix, qué páginas visitan, qué interacciones realizan y obtener estadísticas generales sobre el funcionamiento del sitio. La información recopilada puede incluir datos del navegador, dispositivo, idioma, ubicación aproximada y actividad dentro del sitio. Google procesa esta información conforme a sus propias condiciones y políticas de privacidad. Kivoplix no utiliza estos datos para vender información personal ni para crear campañas de publicidad personalizada."
+        ],
+         "en": [
+        "The website uses Google Analytics 4, a web analytics service provided by Google. This tool helps understand how people use Kivoplix, which pages they visit, what interactions they perform and provides general statistics about website performance. The information collected may include browser, device, language, approximate location and activity within the website. Google processes this information under its own terms and privacy policies. Kivoplix does not use this data to sell personal information or create personalized advertising campaigns."
+        ] 
         }
       },
       {
@@ -2318,10 +2318,10 @@ expectedOutcome: {
         },
         "body": {
           "es": [
-            "El sitio utiliza Google Analytics 4 para obtener estadísticas de uso y funcionamiento. Google Fonts se utiliza para cargar tipografías. Los servicios de alojamiento y distribución del sitio pueden procesar datos técnicos de conexión. WhatsApp se utiliza como canal comunitario y de comunicación; Jitsi está previsto como plataforma para sesiones en directo. Estos proveedores pueden procesar información conforme a sus propios términos y avisos de privacidad, incluso desde servidores ubicados en otros países."
+           "El sitio utiliza Google Analytics 4 para obtener estadísticas de uso y funcionamiento. Google Fonts se utiliza para cargar tipografías. Los servicios de alojamiento y distribución del sitio pueden procesar datos técnicos de conexión. WhatsApp se utiliza como canal comunitario y de comunicación; Jitsi está previsto como plataforma para sesiones en directo. Estos proveedores pueden procesar información conforme a sus propios términos y avisos de privacidad, incluso desde servidores ubicados en otros países.",
           ],
           "en": [
-            "The website uses Google Analytics 4 to obtain usage and performance statistics. Google Fonts is used to load typefaces. Website hosting and content-delivery services may process technical connection data. WhatsApp is used as a community and communication channel; Jitsi is planned as the live-session platform. These providers may process information under their own terms and privacy notices, including on servers located in other countries."
+           "The website uses Google Analytics 4 to obtain usage and performance statistics. Google Fonts is used to load typefaces. Website hosting and content-delivery services may process technical connection data. WhatsApp is used as a community and communication channel; Jitsi is planned as the live-session platform. These providers may process information under their own terms and privacy notices, including on servers located in other countries.",
           ]
         }
       },
@@ -2331,12 +2331,12 @@ expectedOutcome: {
           "en": "Transfers and international processing"
         },
         "body": {
-          "es": [
-  "Al utilizar servicios externos como Google Analytics 4, Google Fonts, WhatsApp, Jitsi y alojamiento web, ciertos datos técnicos y de uso pueden ser procesados fuera de México o comunicados a dichos proveedores para prestar sus servicios. El responsable procurará utilizar proveedores adecuados, limitar los datos compartidos a lo necesario y cumplir los requisitos legales aplicables. No se venden ni se ceden datos para que terceros los exploten con fines propios de publicidad."
-],
-"en": [
-  "When using external services such as Google Analytics 4, Google Fonts, WhatsApp, Jitsi and web hosting, certain technical and usage data may be processed outside Mexico or disclosed to those providers to deliver their services. The controller will seek to use appropriate providers, limit shared data to what is necessary and comply with applicable legal requirements. Data is not sold or disclosed for third parties to exploit for their own advertising purposes."
-]
+         "es": [
+         "Al utilizar servicios externos como Google Analytics 4, Google Fonts, WhatsApp, Jitsi y alojamiento web, ciertos datos técnicos y de uso pueden ser procesados fuera de México o comunicados a dichos proveedores para prestar sus servicios. El responsable procurará utilizar proveedores adecuados, limitar los datos compartidos a lo necesario y cumplir los requisitos legales aplicables. No se venden ni se ceden datos para que terceros los exploten con fines propios de publicidad."
+         ],
+         "en": [
+         "When using external services such as Google Analytics 4, Google Fonts, WhatsApp, Jitsi and web hosting, certain technical and usage data may be processed outside Mexico or disclosed to those providers to deliver their services. The controller will seek to use appropriate providers, limit shared data to what is necessary and comply with applicable legal requirements. Data is not sold or disclosed for third parties to exploit for their own advertising purposes."
+         ] 
         }
       },
       {
@@ -2432,7 +2432,7 @@ expectedOutcome: {
     "en": "Cookies and Similar Technologies Policy",
     "intro": {
       "es": "Última actualización: 1 de diciembre de 2026. Esta política describe las tecnologías locales y externas utilizadas en el sitio web de Kivoplix.",
-"en": "Last updated: December 1, 2026. This policy describes the local and external technologies used on the Kivoplix website."
+      "en": "Last updated: December 1, 2026. This policy describes the local and external technologies used on the Kivoplix website."
     },
     "sections": [
       {
@@ -2483,12 +2483,12 @@ expectedOutcome: {
           "en": "Analytics and advertising cookies or technologies"
         },
         "body": {
-          "es": [
-  "El sitio utiliza Google Analytics 4 para recopilar estadísticas sobre el uso y funcionamiento de la página. Esta herramienta puede utilizar cookies de analítica, como _ga, para distinguir visitantes y comprender sus interacciones con el sitio. La información puede incluir páginas visitadas, duración de las visitas, navegador, dispositivo y actividad general. Estas tecnologías se utilizan con fines estadísticos y de mejora del servicio, no para publicidad personalizada. Los nombres y la duración de las cookies pueden variar según la configuración del servicio y el navegador. Cuando la legislación aplicable exija consentimiento previo para utilizar estas tecnologías, este deberá obtenerse antes de activarlas."
-],
-"en": [
-  "The website uses Google Analytics 4 to collect statistics about website usage and performance. This tool may use analytics cookies, such as _ga, to distinguish visitors and understand their interactions with the website. The information may include pages visited, visit duration, browser, device and general activity. These technologies are used for statistical purposes and service improvement, not for personalized advertising. Cookie names and durations may vary depending on the service configuration and browser. Where applicable law requires prior consent for these technologies, that consent must be obtained before they are activated."
-]
+         "es": [
+         "El sitio utiliza Google Analytics 4 para recopilar estadísticas sobre el uso y funcionamiento de la página. Esta herramienta puede utilizar cookies de analítica, como _ga, para distinguir visitantes y comprender sus interacciones con el sitio. La información puede incluir páginas visitadas, duración de las visitas, navegador, dispositivo y actividad general. Estas tecnologías se utilizan con fines estadísticos y de mejora del servicio, no para publicidad personalizada. Los nombres y la duración de las cookies pueden variar según la configuración del servicio y el navegador. Cuando la legislación aplicable exija consentimiento previo para utilizar estas tecnologías, este deberá obtenerse antes de activarlas."
+         ],
+         "en": [
+         "The website uses Google Analytics 4 to collect statistics about website usage and performance. This tool may use analytics cookies, such as _ga, to distinguish visitors and understand their interactions with the website. The information may include pages visited, visit duration, browser, device and general activity. These technologies are used for statistical purposes and service improvement, not for personalized advertising. Cookie names and durations may vary depending on the service configuration and browser. Where applicable law requires prior consent for these technologies, that consent must be obtained before they are activated."
+         ] 
         }
       },
       {
@@ -2497,12 +2497,12 @@ expectedOutcome: {
           "en": "Third-party services and technologies"
         },
         "body": {
-         "es": [
-  "El sitio utiliza Google Analytics 4 como servicio externo de analítica web. Esta herramienta puede utilizar cookies y tecnologías similares para recopilar estadísticas sobre el uso del sitio. También se cargan fuentes tipográficas desde Google Fonts. Los enlaces a WhatsApp y el uso previsto de Jitsi pueden dirigir al usuario a servicios externos, que pueden aplicar sus propias cookies, almacenamiento y políticas. Kivoplix no controla las tecnologías que dichos proveedores establezcan. Consulta los avisos de cada proveedor antes de utilizar sus servicios."
-],
-"en": [
-  "The website uses Google Analytics 4 as an external web analytics service. This tool may use cookies and similar technologies to collect statistics about website usage. Typefaces are also loaded from Google Fonts. Links to WhatsApp and the planned use of Jitsi may direct users to external services, which may apply their own cookies, storage and policies. Kivoplix does not control the technologies set by these providers. Review each provider’s notices before using their services."
-] 
+          "es": [
+        "El sitio utiliza Google Analytics 4 como servicio externo de analítica web. Esta herramienta puede utilizar cookies y tecnologías similares para recopilar estadísticas sobre el uso del sitio. También se cargan fuentes tipográficas desde Google Fonts. Los enlaces a WhatsApp y el uso previsto de Jitsi pueden dirigir al usuario a servicios externos, que pueden aplicar sus propias cookies, almacenamiento y políticas. Kivoplix no controla las tecnologías que dichos proveedores establezcan. Consulta los avisos de cada proveedor antes de utilizar sus servicios."
+        ],
+        "en": [
+        "The website uses Google Analytics 4 as an external web analytics service. This tool may use cookies and similar technologies to collect statistics about website usage. Typefaces are also loaded from Google Fonts. Links to WhatsApp and the planned use of Jitsi may direct users to external services, which may apply their own cookies, storage and policies. Kivoplix does not control the technologies set by these providers. Review each provider’s notices before using their services."
+        ]
         }
       },
       {
