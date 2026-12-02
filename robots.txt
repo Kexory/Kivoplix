@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pages/exito.html
+Disallow: /pages/cancelado.html
+Sitemap: [REEMPLAZAR: URL DEL SITIO]/sitemap.xml

@@ -1,0 +1,20 @@
+# Dependencies and local build output
+node_modules/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+.credentials/
+
+# Local tooling
+.DS_Store
+.vercel/
+.netlify/
