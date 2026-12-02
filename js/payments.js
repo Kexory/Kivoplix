@@ -1,4 +1,3 @@
-
 (() => {
   const K = window.KX;
   const T = () => K.ui[KXApp.lang];
